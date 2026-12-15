@@ -25,7 +25,7 @@ app.get("/", (req, res) => {
 app.use("/api/students", studentRoutes);
 
 // Start server
-const PORT = process.env.PORT || 6000;
+const PORT = process.env.PORT || 8000;
 
 const startServer = async () => {
   try {
