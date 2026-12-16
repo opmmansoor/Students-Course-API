@@ -1,10 +1,10 @@
 
-import express from "express";
+// import express from "express";
 
-import {createStudent,} from "../controllers/studentController.js";
+// import {createStudent,} from "../controllers/studentController.js";
 
-const router = express.Router();
+// const router = express.Router();
 
-router.post("/", createStudent);
+// router.post("/", createStudent);
 
-export default router;
+// export default router;

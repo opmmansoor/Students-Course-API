@@ -1,7 +1,7 @@
 
 import mongoose from "mongoose";
 
-const studentSchema = new mongoose.Schema(
+ const studentSchema = new mongoose.Schema(
   {
     firstName: {
       type: String,
@@ -33,6 +33,12 @@ const studentSchema = new mongoose.Schema(
       required: true,
     },
 
+    role: {
+      type: String,
+      enum: ["student", "admin"],
+      default: "student",
+    },
+
     isActive: {
       type: Boolean,
       default: true,
@@ -43,6 +49,6 @@ const studentSchema = new mongoose.Schema(
   }
 );
 
-const Student = mongoose.model("Student", studentSchema);
+ const Student = mongoose.model("Student", studentSchema);
 
-export default Student;
+ export default Student;
