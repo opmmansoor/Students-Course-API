@@ -1,7 +1,7 @@
 
 import mongoose from "mongoose";
 
- const studentSchema = new mongoose.Schema(
+ const userSchema = new mongoose.Schema(
   {
     firstName: {
       type: String,
@@ -49,6 +49,6 @@ import mongoose from "mongoose";
   }
 );
 
- const Student = mongoose.model("Student", studentSchema);
+ const User = mongoose.model("User", userSchema);
 
- export default Student;
+ export default User;
