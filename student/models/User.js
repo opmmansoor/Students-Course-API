@@ -1,16 +1,10 @@
-
 import mongoose from "mongoose";
 
- const userSchema = new mongoose.Schema(
+const userSchema = new mongoose.Schema(
   {
-    firstName: {
+    name: {
       type: String,
       required: true,
-      trim: true,
-    },
-
-    lastName: {
-      type: String,
       trim: true,
     },
 
@@ -22,15 +16,11 @@ import mongoose from "mongoose";
       trim: true,
     },
 
-    age: {
-      type: Number,
-      required: true,
-      min: 1,
-    },
-
-    className: {
+    password: {
       type: String,
       required: true,
+      minlength: 8,
+      select: false,
     },
 
     role: {
@@ -44,11 +34,9 @@ import mongoose from "mongoose";
       default: true,
     },
   },
-  {
-    timestamps: true,
-  }
+  { timestamps: true }
 );
 
- const User = mongoose.model("User", userSchema);
+const User = mongoose.model("User", userSchema);
 
- export default User;
+export default User;

@@ -1,7 +1,0 @@
-{
-  "dependencies": {
-    "bcrypt": "^6.0.0",
-    "crypt": "^0.0.2",
-    "jsonwebtoken": "^9.0.3"
-  }
-}

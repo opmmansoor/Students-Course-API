@@ -14,6 +14,7 @@
   "type": "module",
   "dependencies": {
     "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
@@ -22,10 +23,18 @@
     "express-validator": "^7.3.2",
     "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.13.5",
+    "mongoose": "^9.13.6",
     "morgan": "^1.12.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/opmmansoor/Students-Course-API.git"
+  },
+  "bugs": {
+    "url": "https://github.com/opmmansoor/Students-Course-API/issues"
+  },
+  "homepage": "https://github.com/opmmansoor/Students-Course-API#readme"
 }
